@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  background: #0f172a;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 40px;
+  text-align: center;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.app h1 {
+  color: #f8fafc;
+  margin-bottom: 30px;
+}
+
+.card-container {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  flex-wrap: wrap;
+  max-width: 900px;
+  margin: 0 auto;
+}
